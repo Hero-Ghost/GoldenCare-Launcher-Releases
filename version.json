@@ -1,9 +1,9 @@
 {
-  "version_code": 31,
-  "version_name": "1.3.13",
+  "version_code": 32,
+  "version_name": "1.3.14",
   "apk_url": "https://raw.githubusercontent.com/Hero-Ghost/GoldenCare-Launcher-Releases/main/GoldenCareLauncher.apk",
-  "apk_sha256": "e9b74c154c14a73c4e956bc5d697ef52aa184ad5d3e999ee0711132653b52782",
-  "release_notes": "עדכון גרסה 1.3.13: משפטים מהירים להשמעה קולית בתוך שיחה פעילה (כן, בסדר, לא, הכול בסדר, תגיע לבקר אותי, אני לא מרגיש טוב ועוד) עם גלילה נוחה, כפתורי חזור ועצור, הפעלת רמקול אוטומטית והקראה בעברית טבעית גם ללא אינטרנט.",
+  "apk_sha256": "4f8336b73834cbd9e975f6fefa1063cb31356a56efdd10a7a36ce271f96e0edb",
+  "release_notes": "עדכון גרסה 1.3.14: תיקון אודיו בשיחה פעילה — ניתוב המשפטים המהירים לערוץ נגישות חזק וברור דרך הרמקול הראשי, הגברת LoudnessEnhancer והמתנה קצרה לפתיחת הרמקול למניעת קטיעת תחילת המשפט.",
   "is_killed": false,
   "kill_message": "התוכנה נחסמה על ידי המפתח, תודה רבה למי שהשתמש",
   "licensing": {
