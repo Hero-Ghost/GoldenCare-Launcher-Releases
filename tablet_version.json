@@ -1,7 +1,7 @@
 {
-  "version_code": 3,
-  "version_name": "1.1.1",
+  "version_code": 4,
+  "version_name": "1.1.2",
   "apk_url": "https://raw.githubusercontent.com/Hero-Ghost/GoldenCare-Launcher-Releases/main/GoldenCareTabletLauncher.apk",
-  "apk_sha256": "1be18b88bab54f0d4aad453fce111ff9c57bff54968907b7b8917ca330b929ae",
-  "release_notes": "עדכון גרסה 1.1.1: פתיחה ישירה ל-YouTube Shorts, סרגל ניווט ללא חפיפה עם שחזור אוטומטי בחיבור מחדש, ועדכונים מ-GitHub."
+  "apk_sha256": "c0cd2eb0675b3b2fe64556b78478c4b9c841b7258d700afa932be0ca8f7c8d0f",
+  "release_notes": "עדכון גרסה 1.1.2: שיפורי ביצועים וזיכרון, ניקוי דליפות חיבורים ווידאו, ותיקון טיימר שעון ו-TV."
 }
