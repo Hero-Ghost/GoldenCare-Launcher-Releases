@@ -1,7 +1,7 @@
 {
-  "version_code": 4,
-  "version_name": "1.1.2",
+  "version_code": 5,
+  "version_name": "1.1.3",
   "apk_url": "https://raw.githubusercontent.com/Hero-Ghost/GoldenCare-Launcher-Releases/main/GoldenCareTabletLauncher.apk",
-  "apk_sha256": "c0cd2eb0675b3b2fe64556b78478c4b9c841b7258d700afa932be0ca8f7c8d0f",
-  "release_notes": "עדכון גרסה 1.1.2: שיפורי ביצועים וזיכרון, ניקוי דליפות חיבורים ווידאו, ותיקון טיימר שעון ו-TV."
+  "apk_sha256": "8fb097b6b7986b51de6627c30fe22789d40e5a754399e7dceeea1fa083bb0f45",
+  "release_notes": "עדכון גרסה 1.1.3: תיקון קריסות בצפייה בטלוויזיה (מעבר ל-ExoPlayer יציב) ותיקון סרגל ניווט כפול."
 }
