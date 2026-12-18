@@ -1,9 +1,9 @@
 {
-  "version_code": 39,
-  "version_name": "1.3.21",
+  "version_code": 40,
+  "version_name": "1.3.22",
   "apk_url": "https://raw.githubusercontent.com/Hero-Ghost/GoldenCare-Launcher-Releases/main/GoldenCareLauncher.apk",
-  "apk_sha256": "b26433d8842207262b4a12171faf204a9468d37c519ea7e981dbe1f0c68f5f9a",
-  "release_notes": "עדכון גרסה 1.3.21: תיקון הצגת ומענה שיחות וידאו ושיחות קוליות נכנסות מוואטסאפ ישירות דרך החייגן של גולדן קר (כולל זיהוי מיידי דרך שירות הנגישות ומתג בהגדרות הניהול), ופתיחה ונעילה של YouTube במצב Shorts בלבד בזמן מצב קיוסק.",
+  "apk_sha256": "466fd6db3a458d59ebe3e1fde707171c7b0aa6a7cfb5258b9f635313923cc720",
+  "release_notes": "עדכון גרסה 1.3.22: תיקון חיוג אוטומטי לשיחת וידאו בוואטסאפ ללא מגע נוסף, ותיקון הצגת ומענה לשיחות וידאו וקול נכנסות מוואטסאפ מעל מסך האפליקציה (כולל שכבת מענה מלאה ומחוות החלקה אוטומטית).",
   "is_killed": false,
   "kill_message": "התוכנה נחסמה על ידי המפתח, תודה רבה למי שהשתמש",
   "licensing": {
