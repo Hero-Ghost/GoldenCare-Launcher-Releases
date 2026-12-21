@@ -1,9 +1,9 @@
 {
-  "version_code": 40,
-  "version_name": "1.3.22",
+  "version_code": 41,
+  "version_name": "1.3.23",
   "apk_url": "https://raw.githubusercontent.com/Hero-Ghost/GoldenCare-Launcher-Releases/main/GoldenCareLauncher.apk",
-  "apk_sha256": "466fd6db3a458d59ebe3e1fde707171c7b0aa6a7cfb5258b9f635313923cc720",
-  "release_notes": "עדכון גרסה 1.3.22: תיקון חיוג אוטומטי לשיחת וידאו בוואטסאפ ללא מגע נוסף, ותיקון הצגת ומענה לשיחות וידאו וקול נכנסות מוואטסאפ מעל מסך האפליקציה (כולל שכבת מענה מלאה ומחוות החלקה אוטומטית).",
+  "apk_sha256": "536db3355f96aaee2286b78e8c88d5fe3049e1e1da4fe9e7eb776284f8f717c1",
+  "release_notes": "עדכון גרסה 1.3.23: תיקון מלא לחיוג אוטומטי לשיחת וידאו בוואטסאפ ישירות מהחייגן (ללא פתיחת צ'אט ידנית וללא מגע נוסף, כולל תמיכה בכפתור השיחה המאוחד החדש של וואטסאפ ומחוות לחיצה ישירה).",
   "is_killed": false,
   "kill_message": "התוכנה נחסמה על ידי המפתח, תודה רבה למי שהשתמש",
   "licensing": {
